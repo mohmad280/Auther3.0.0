@@ -48,6 +48,7 @@ public class SecurityConfig {
                 .requestMatchers("/api/auth/**").permitAll()
                 .requestMatchers(HttpMethod.POST, "/api/users").permitAll()
                 .requestMatchers(HttpMethod.POST, "/api/users/").permitAll()
+                .requestMatchers(HttpMethod.GET, "/api/users/export").permitAll()
                 .requestMatchers(HttpMethod.GET, "/api/registration-settings").permitAll()
                 .anyRequest().authenticated()
             )
